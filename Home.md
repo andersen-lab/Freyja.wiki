@@ -6,5 +6,5 @@ Contents:
 2. [Terra Workflow](https://github.com/andersen-lab/Freyja/wiki/Terra-Workflow)
 3. [Custom plotting tutorial](https://github.com/andersen-lab/Freyja/wiki/custom-plotting-tutorial)
 4. [Barcode analysis tutorial](https://github.com/andersen-lab/Freyja/wiki/lineage-barcode-extract)
-
+4. [Mutation co-occurrence analysis tutorial](https://github.com/andersen-lab/Freyja/wiki/read-analysis-tutorial)
 Let us know if there's anything else you'd like to see!
